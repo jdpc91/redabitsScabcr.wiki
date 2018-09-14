@@ -2,7 +2,7 @@ Lista de Tablas dentro de la base de datos:
 
 ```
 TABLE_NAME                                                                                                                      
-----------------------------------------------------------------------------------------------------------------------
+------------------------
 COMPRAS
 Configuracion
 CTASXCOBRAR

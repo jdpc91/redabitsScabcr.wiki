@@ -55,40 +55,41 @@ SELECT COLUMN_NAME,IS_NULLABLE,DATA_TYPE FROM INFORMATION_SCHEMA.COLUMNS WHERE T
 ## Tabla: FACTURAS
 
 ```
-COLUMN_NAME            IS_NULLABLE  DATA_TYPE
----------------------- ----------- -----------
-NUM_FACTURA            NO           float
-COD_POS                NO           char
-TIPO                   NO           char
-FECHA                  YES          datetime
-MONTO_TOTAL            YES          float
-SUBTOTAL               YES          float
-IV                     YES          float
-VENDEDOR               YES          varchar
-CAJERO                 YES          varchar
-CLIENTE                YES          varchar
-DESCUENTO              YES          float
-MONTO_CONTADO          YES          float
-MONTO_CHEQUE           YES          float
-MONTO_TARJETA          YES          float
-MONTO_CREDITO          YES          float
-MONTO_NC               YES          float
-MONTO_CERTIFICADO      YES          float
-COD_TARJ               YES          char
-CEDULA                 YES          varchar
-CORREO                 YES          varchar
-FOLIOMH                YES          varchar
-LINK                   YES          varchar
-LINK_RESPUESTA         YES          varchar
-LINK_PDF               YES          varchar
-RESPUESTA_HACIENDA     YES          varchar
-RESPUESTA_TRIBUTACION  YES          varchar
-OBSERVACIONES          YES          varchar
-HILERA                 YES          varchar
-TIPO_CEDULA            YES          char
-EMAIL                  YES          varchar
-EXONERADO              YES          char
-MENSAJE_ERROR          YES          varchar
+Changed database context to 'TESTING'.
+COLUMN_NAME            IS_NULLABLE  DATA_TYPE  CHARACTER_MAXIMUM_LENGTH
+---------------------- ------------ ---------- ------------------------
+NUM_FACTURA            NO           float      NULL
+COD_POS                NO           char       8
+TIPO                   NO           char       11
+FECHA                  YES          datetime   NULL
+MONTO_TOTAL            YES          float      NULL
+SUBTOTAL               YES          float      NULL
+IV                     YES          float      NULL
+VENDEDOR               YES          varchar    50
+CAJERO                 YES          varchar    50
+CLIENTE                YES          varchar    50
+DESCUENTO              YES          float      NULL
+MONTO_CONTADO          YES          float      NULL
+MONTO_CHEQUE           YES          float      NULL
+MONTO_TARJETA          YES          float      NULL
+MONTO_CREDITO          YES          float      NULL
+MONTO_NC               YES          float      NULL
+MONTO_CERTIFICADO      YES          float      NULL
+COD_TARJ               YES          char       6
+CEDULA                 YES          varchar    20
+CORREO                 YES          varchar    100
+FOLIOMH                YES          varchar    250
+LINK                   YES          varchar    500
+LINK_RESPUESTA         YES          varchar    500
+LINK_PDF               YES          varchar    500
+RESPUESTA_HACIENDA     YES          varchar    1000
+RESPUESTA_TRIBUTACION  YES          varchar    1000
+OBSERVACIONES          YES          varchar    100
+HILERA                 YES          varchar    2000
+TIPO_CEDULA            YES          char       2
+EMAIL                  YES          varchar    30
+EXONERADO              YES          char       2
+MENSAJE_ERROR          YES          varchar    -1
 
 (32 rows affected)
 ```

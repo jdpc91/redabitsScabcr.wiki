@@ -49,7 +49,7 @@ Este dato se puede averiguar con el siguiente query:
 ```
 USE <nombre de la base de datos>
 GO
-SELECT COLUMN_NAME,IS_NULLABLE,DATA_TYPE FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_NAME='<nombre de la tabla>'
+SELECT COLUMN_NAME,IS_NULLABLE,DATA_TYPE,CHARACTER_MAXIMUM_LENGTH FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_NAME='<nombre de la tabla>'
 ```
 
 ## Tabla: FACTURAS
